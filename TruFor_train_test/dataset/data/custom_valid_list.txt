@@ -1,0 +1,2 @@
+CustomDataset/valid/images/c8tf5mq_0.png CustomDataset/valid/masks/c8tf5mq_0_mask.png
+CustomDataset/valid/images/c8ua0at_0.jpg CustomDataset/valid/masks/c8ua0at_0_mask.png

@@ -1,0 +1,22 @@
+DATASET:
+  TRAIN: ['CUSTOM']
+  VALID: ['CUSTOM']
+
+TRAIN:
+  PRETRAINING: 'pretrained_weights/trufor.pth.tar'
+
+MODEL:
+  NAME: detconfcmx
+  PRETRAINED: 'pretrained_models/segformers/mit_b2.pth'
+  MODS: ('RGB','NP++')
+  EXTRA:
+      BACKBONE: mit_b2
+      DECODER: MLPDecoder
+      DECODER_EMBED_DIM: 512
+      PREPRC: 'imagenet'
+      BN_EPS: 0.001
+      BN_MOMENTUM: 0.1
+      NP_WEIGHTS: 'pretrained_models/noiseprint++/noiseprint++.th'
+      MODULES: ['NP++','backbone','loc_head','conf_head','det_head']
+      FIX_MODULES: ['NP++']
+      DETECTION: 'confpool'

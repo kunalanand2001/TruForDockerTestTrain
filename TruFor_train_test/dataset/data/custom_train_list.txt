@@ -1,0 +1,4 @@
+CustomDataset/train/images/00099_fake.jpg CustomDataset/train/masks/00099_fake_mask.png
+CustomDataset/train/images/00107_fake.jpg CustomDataset/train/masks/00107_fake_mask.png
+CustomDataset/train/images/00109_fake.jpg CustomDataset/train/masks/00109_fake_mask.png
+CustomDataset/train/images/c8tt7fg_0.jpg CustomDataset/train/masks/c8tt7fg_0_mask.png
